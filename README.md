@@ -1,35 +1,33 @@
-# DESVELO
+# DESVELO · EH KOM
 
 ![DESVELO: piano vertical, edición EH KOM](DESVELO-banner.jpg)
 
-**EH KOM · Piano de desván para Organelle S2**
+**[Descargar / Download DESVELO r10](https://github.com/fragmentalabs/desvelo/releases/tag/r10)** · [r07 anterior / previous r07](https://github.com/fragmentalabs/desvelo/releases/tag/r07)
 
-Un piano vertical antiguo, encontrado bajo el polvo. A una tecla le corresponde una nota. El desgaste viene del timbre: madera, cinta y un poco de aire entre las notas. No de un arpegio ni de un delay forzado al arrancar.
+### Español
+DESVELO es un piano vertical de desván para Organelle S2. La r10 oscurece el ataque y añade un golpecito de madera y fieltro solo al soltar la tecla, como el retorno de su mecanismo. Es sintetizado: no es un eco ni otra nota. Algunas teclas tienen una desviación de afinación pequeña y fija. EDAD controla ese desgaste y arranca al 44 %.
 
-### Instalación
-Descarga [`DESVELO_07_EHKOM.zip`](https://github.com/fragmentalabs/desvelo/releases/tag/r07), descomprímelo y copia la carpeta `DESVELO-07` entera dentro de `Patches`. Abre el patch desde el menú del Organelle. Conserva cualquier revisión anterior en su propia carpeta.
+**Instalación:** descomprime el ZIP adjunto y copia la carpeta DESVELO-10 entera dentro de Patches. Gira el selector para navegar. Si un mando no responde, cruza el valor que muestra la pantalla.
 
-### Tres páginas, un solo loop
-Gira el selector para navegar. Los cuatro potenciómetros editan la página activa; lleva cada mando hasta el valor mostrado para recogerlo sin saltos.
+1. **PIANO** · 1 Resolución degrada la lectura; 2 Cola ajusta la liberación; 3 Edad oscurece, añade retorno y desgaste de afinación; 4 Octava transpone −2 a +1. Prueba Edad al 44 % y toca notas cortas con los efectos a cero.
+2. **CINTA** · 1 Velocidad, 50–100 %; 2 Ruido, Cinta/Vinilo/Motor/AM; 3 Color, brillo del ruido; 4 Nivel, volumen del ruido. Prueba Vinilo con Nivel al 65 %. Cinta no altera la toma ya grabada.
+3. **ECOS** · A: 1 Level, 2 Repeats, 3 Size, 4 Spread. B: 1 Scan, 2 Modify, 3 Manual/Auto, 4 sin función. Pulsa el selector para cambiar de banco. Toca una frase y luego recupérala con Scan.
+4. **REVERB** · 1 Mezcla; 2 Cola, hasta 28 s nominales; 3 Espacio, tamaño y predelay; 4 Tono, brillo de la cola. Prueba 45/85/80/55 % con un acorde corto.
 
-1. **Piano.** Resolución, cola al soltar, edad del timbre y octava. Para probarlo: toca una misma nota y sube Edad sin tocar la octava.
-2. **Cinta.** Velocidad (50–100 %), textura (Cinta/Vinilo/Motor/AM), color y nivel del ruido. A 100 % el piano suena a velocidad natural. Para oír la diferencia entre las cuatro texturas, deja Color al 75 % y prueba Nivel al 65 %. Para apagar el ruido, baja Nivel a 0 %.
-3. **Ecos.** Banco A: Level, Repeats, Size, Spread. Banco B: Scan, Modify y Manual/Auto. Pulsa brevemente el selector para alternarlos. Para probarlo: toca una frase, espera y usa Scan para recuperarla de la memoria. Con Level a cero no hay eco audible.
+**AUX:** un toque graba; el siguiente cierra y reproduce. Mantén cuatro segundos para cortar todo, borrar toma y memorias de los efectos y restaurar los ajustes. Un solo loop estéreo de hasta 12 s en RAM.
 
-### AUX
-- **Un toque:** empieza a grabar el piano en estéreo.
-- **Otro toque:** termina y reproduce la toma.
-- **Dos toques rápidos durante PLAY:** detienen loop, notas, ruido y ecos. La siguiente nota vuelve a abrir el sonido.
-- **Mantén 4 segundos:** restaura los ajustes de fábrica y vuelve a Piano, sin borrar ni parar la toma en curso.
+### English
+DESVELO is a dusty upright piano for Organelle S2. r10 darkens the attack and adds a brief wooden-and-felt knock only when the key is released, like a returning piano action. It is synthesized, not a delay or a second note. A few keys have small, fixed tuning offsets. Age sets the amount of wear and defaults to 44%.
 
-Las páginas no son pistas: la toma es única, de hasta 12 segundos, y se guarda en RAM. No se graban LINE IN, el ambiente ni los ecos.
+**Installation:** extract the attached ZIP and copy the entire DESVELO-10 folder into Patches. Turn the encoder to browse. If a knob does not respond, pass the stored value on screen.
 
-### r07
-Reverse retirado. Velocidad orientada de 50 % a la izquierda a 100 % a la derecha. Cuatro perfiles de ruido sintetizados, con color y nivel. Nuevo transporte AUX.
+1. **PIANO** · 1 Resolution degrades sample playback; 2 Release sets the note's fade; 3 Age darkens the piano and adds key return and worn tuning; 4 Octave transposes −2 to +1. Try Age at 44% and play detached notes with the effects off.
+2. **TAPE** · 1 Speed, 50–100%; 2 Noise, Tape/Vinyl/Motor/AM; 3 Colour, noise brightness; 4 Level, noise volume. Try Vinyl with Level at 65%. Tape does not change a previously recorded take.
+3. **ECHOES** · A: 1 Level, 2 Repeats, 3 Size, 4 Spread. B: 1 Scan, 2 Modify, 3 Manual/Auto, 4 unused. Tap the encoder to switch banks. Play a phrase, then recover it using Scan.
+4. **REVERB** · 1 Mix; 2 Decay, up to 28 s nominally; 3 Space, size and pre-delay; 4 Tone, tail brightness. Try 45/85/80/55% on a short chord.
 
-### Créditos y verificación
-Patch en Pure Data Vanilla. Banco de piano basado en [Meta Piano (CC0)](https://github.com/facebookincubator/Meta-open-sound). Las texturas de ruido son sintetizadas. [Generation Loss MKII](https://www.chasebliss.com/generation-loss-mkii) y [Vinyl](https://www.izotope.com/products/vinyl) son referencias de carácter. La página Ecos toma ideas de la memoria de [Habit](https://www.chasebliss.com/habit), sin ser un clon.
+**AUX:** tap to record and tap again to finish and loop. Hold for four seconds to stop, clear the take and effect memories, and restore defaults. One stereo loop of up to 12 seconds in RAM.
 
-DSP comprobado a 44,1 y 48 kHz en Pure Data. No se ha verificado aquí la ejecución en un Organelle físico.
+**Créditos / Credits:** Pure Data Vanilla. [Meta Piano (CC0)](https://github.com/facebookincubator/Meta-open-sound). Reverb de diseño propio inspirada en Andromeda de [Valhalla Supermassive](https://valhalladsp.com/shop/reverb/valhalla-supermassive/). / Independently designed reverb inspired by Andromeda. No plugin code or presets included.
 
-**Sugerencias:** se aceptan ideas y avisos en Issues y en los comentarios de Patchstorage.
+**Pruebas / Testing:** Pure Data a 44,1 y 48 kHz. Pendiente de prueba física en S2. / DSP tested at 44.1 and 48 kHz in Pure Data. Physical S2 testing is pending. Sugerencias e incidencias bienvenidas. / Feedback and bug reports welcome.
