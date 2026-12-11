@@ -31,3 +31,6 @@ DESVELO is a dusty upright piano for Organelle S2. r10 darkens the attack and ad
 **Créditos / Credits:** Pure Data Vanilla. [Meta Piano (CC0)](https://github.com/facebookincubator/Meta-open-sound). Reverb de diseño propio inspirada en Andromeda de [Valhalla Supermassive](https://valhalladsp.com/shop/reverb/valhalla-supermassive/). / Independently designed reverb inspired by Andromeda. No plugin code or presets included.
 
 **Pruebas / Testing:** Pure Data a 44,1 y 48 kHz. Pendiente de prueba física en S2. / DSP tested at 44.1 and 48 kHz in Pure Data. Physical S2 testing is pending. Sugerencias e incidencias bienvenidas. / Feedback and bug reports welcome.
+
+
+[DESVELO r10 en / on Patchstorage](https://patchstorage.com/desvelo-%c2%b7-eh-kom/)
